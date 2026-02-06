@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Địa ngục của xthabao1 - Hà Bảo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Welcome Screen -->
+    <div id="welcomeScreen">
+        <div class="flame-particles" id="flameParticles"></div>
+        <div class="welcome-panel">
+            <h1 class="welcome-title">ĐỊA NGỤC CỦA XTHABAO1</h1>
+            <h2 class="welcome-subtitle">Hà Bảo</h2>
+            <button class="enter-btn" onclick="enterHell()">Dạ anh Bảo</button>
+        </div>
+    </div>
+
+    <!-- Particles background -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Main game container -->
+    <div class="container" id="gameContainer">
+        <!-- Summoning circle -->
+        <div class="summoning-circle">
+            <div class="runes" id="runes"></div>
+        </div>
+
+        <!-- Demon character -->
+        <div class="demon-container">
+            <div class="demon-aura"></div>
+            <div class="demon-body">
+                <!-- Bat Wings -->
+                <div class="wings">
+                    <div class="wing left">
+                        <div class="wing-membrane">
+                            <div class="wing-segment"></div>
+                            <div class="wing-segment"></div>
+                            <div class="wing-segment"></div>
+                        </div>
+                    </div>
+                    <div class="wing right">
+                        <div class="wing-membrane">
+                            <div class="wing-segment"></div>
+                            <div class="wing-segment"></div>
+                            <div class="wing-segment"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Head -->
+                <div class="demon-head">
+                    <div class="horn left"></div>
+                    <div class="horn right"></div>
+                    <div class="eyes">
+                        <div class="eye">
+                            <div class="pupil" id="pupilLeft"></div>
+                        </div>
+                        <div class="eye">
+                            <div class="pupil" id="pupilRight"></div>
+                        </div>
+                    </div>
+                    <div class="mouth" id="mouth"></div>
+                </div>
+
+                <!-- Torso -->
+                <div class="torso">
+                    <div class="arms">
+                        <div class="arm left">
+                            <div class="hand">
+                                <div class="claw"></div>
+                                <div class="claw"></div>
+                                <div class="claw"></div>
+                                <div class="claw"></div>
+                            </div>
+                        </div>
+                        <div class="arm right">
+                            <div class="hand">
+                                <div class="claw"></div>
+                                <div class="claw"></div>
+                                <div class="claw"></div>
+                                <div class="claw"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Demon Tail -->
+                    <div class="demon-tail">
+                        <div class="tail-segment"></div>
+                        <div class="tail-segment"></div>
+                        <div class="tail-segment"></div>
+                        <div class="tail-segment"></div>
+                        <div class="tail-tip"></div>
+                    </div>
+                </div>
+
+                <!-- Legs -->
+                <div class="legs">
+                    <div class="leg">
+                        <div class="foot"></div>
+                    </div>
+                    <div class="leg">
+                        <div class="foot"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dialog box -->
+        <div class="dialog-box">
+            <div class="demon-text" id="demonText"></div>
+            <div class="choices" id="choices"></div>
+        </div>
+
+        <!-- Status bars -->
+        <div class="status-container">
+            <div class="status-bar">
+                <div class="status-label">Thiện cảm 💜</div>
+                <div style="background: rgba(138, 43, 226, 0.2); height: 20px; border-radius: 5px; overflow: hidden;">
+                    <div class="status-bar-fill favor-bar" id="favorBar" style="width: 30%;"></div>
+                </div>
+            </div>
+            <div class="status-bar">
+                <div class="status-label">Phẫn nộ 🔥</div>
+                <div style="background: rgba(255, 0, 0, 0.2); height: 20px; border-radius: 5px; overflow: hidden;">
+                    <div class="status-bar-fill anger-bar" id="angerBar" style="width: 20%;"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contract seal -->
+        <div class="contract-seal" id="contractSeal">📜</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
